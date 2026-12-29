@@ -25,6 +25,12 @@
 
 **Переход:** капитан выигрывает большую партию рома у трактирщика и отправляет партию отнести ром на корабль.
 
+**Музыка**
+* Основной трек: [Two Hornpipes (Tortuga) — Hans Zimmer](https://open.spotify.com/track/1I9MOstMVcWANW8Hj3JOQW)
+* Если нужен более длинный фон: [Salty Sailor — David Arkenstone](https://open.spotify.com/track/7mgdH0ViK3hiUD9cqgiwV3)
+* Ближе к настолке: [Barleywine — Will Savino](https://open.spotify.com/track/14SXDaFFXKhigF0qcaHl38)
+* Трактир Baldur's Gate 3: [Ale of Balduran — Borislav Slavov](https://open.spotify.com/track/3bR9lqBpz0S21rvM24R9nH)
+
 ## Сцена 2: Захваченный корабль
 
 **Место:** пристань рядом с кораблем
@@ -42,6 +48,11 @@
 
 **Переход:** группа ушла от корабля
 
+**Музыка**
+* Основной трек: [The Black Pearl — Klaus Badelt](https://open.spotify.com/track/60J6XucIsjZBtN7lhJ1Qge)
+* Если нужен портовый фон подлиннее: [Port Royal — Antti Martikainen](https://open.spotify.com/track/5SW5TlL11jITSouUe4HmUg)
+* Ближе к настолке: [Grimdocks — Will Savino](https://open.spotify.com/track/2wqBZ32omgAMsYpYZ3WVlo)
+
 ## Сцена 3: Встреча со старпомом
 
 **Место:** улицы города, базар, бани, стражники
@@ -58,6 +69,14 @@
 
 **Переход:** группа отбила кота, он превращается в старпома и рассказывает о том, что случилось в трактире
 
+**Музыка**
+* Пиратский вариант: [Jack Sparrow — Hans Zimmer](https://open.spotify.com/track/2PN6TyqjtzffLkLhB4dgEC)
+* Если погоня переходит в драку: [Swords Crossed — Klaus Badelt](https://open.spotify.com/track/6NbmIRynI3wTN4UWsl39ky)
+* Бодрая погоня, ближе к настолке: [Ain't Gettin' Away With It — Will Savino](https://open.spotify.com/track/7AIGRcXIR8Lac4vThfmlVZ)
+* Ещё одна бодрая погоня: [Cut to the Chase — Henry Jackman](https://open.spotify.com/track/5bRayxnRkkw5zzT8BT3xF8)
+* Комичная энергия погони: [Bard Dance — Borislav Slavov](https://open.spotify.com/track/4RyPvJk0n6DLCptEoe6PE7)
+* Погоня за хитрецом: [Catch the Trickster — Will Savino](https://open.spotify.com/album/5QBRHB4hFdd4bKnHpIxTaY), трек 23 на альбоме Music d20: Vol. 2
+
 ## Сцена 4: Разговор со старпомом
 
 **Место:** где то на улице рядом с тюрьмой
@@ -71,6 +90,11 @@
 * каждые 2 часа идет пересменка
 
 **Переход:** группа сформировала план как проникнуть в тюрьму
+
+**Музыка**
+* Основной трек: [The Medallion Calls — Klaus Badelt](https://open.spotify.com/track/35gFlKdC4Pmo88Go1cVrae)
+* Если разговор тише и тревожнее: [Moonlight Serenade — Klaus Badelt](https://open.spotify.com/track/6Mh6lSab3DVaY3wzuZYs6f)
+* Ближе к настолке: [These Walls Tell Tales — Will Savino](https://open.spotify.com/track/6DeTD4rNZiMPzJ8pbFn3xt)
 
 ## Сцена 5: Проникновение в тюрьму
 
@@ -88,6 +112,16 @@
 * стража тюрьмы
 * начальник стражи тюрьмы
 
+**Музыка**
+* Пиратский вариант: [Barbossa Is Hungry — Klaus Badelt](https://open.spotify.com/track/5VJeibEwyQApbRi3tnhWs1)
+* Если давит срок казни: [Walk The Plank — Klaus Badelt](https://open.spotify.com/track/0fCE6NtM7kwrznu5ehOy22)
+* Тихое проникновение: [Cunning Cruel Crits — Borislav Slavov](https://open.spotify.com/track/4nkkpWp0uJpvQXmlokSXcJ)
+* Тихое проникновение, ещё вариант: [Shadows And Conspiracies — Marcin Przybyłowicz](https://open.spotify.com/track/7LwrqZr2M0BcCrqR3pYIgX)
+* Тихое проникновение, короткий фон: [In the Shadows — Inon Zur](https://open.spotify.com/track/58iiBtgwX2GMeCSTDisWNZ)
+* Проникновение с боем: [Old Time Battles, Pt. 1 — Borislav Slavov](https://open.spotify.com/track/15nEdGMv4FycmhCTwKQXJy)
+* Проникновение с боем, длиннее: [Sixteen Strikes — Borislav Slavov](https://open.spotify.com/track/0TsQvGGDO4qzdnf82HuGI1)
+* Проникновение с боем, пиратский RPG: [Order of the Assassin — Brian Tyler](https://open.spotify.com/track/7HC2dUiukgeEPbDxSFVfK6)
+
 ## Сцена 6: Освобождение корабля
 
 **Место:** корабль
@@ -101,6 +135,15 @@
 **Статблоки**
 * стража тюрьмы
 * начальник стражи тюрьмы
+
+**Музыка**
+* Бой за корабль: [One Last Shot — Klaus Badelt](https://open.spotify.com/track/00f5PRX5IZwqWQUYnHm39U)
+* Когда корабль отходит от пирса: [Drink Up Me Hearties Yo Ho — Hans Zimmer](https://open.spotify.com/track/0HewdQ1l9bckQXPfIO3CYH)
+* Короткий пиратский акцент: [He's a Pirate — Klaus Badelt](https://open.spotify.com/track/4gSFLzxbl5FsniKzQrtqTJ)
+* Бодрый бой, ближе к настолке: [Tussle in the Shipyard — Will Savino](https://open.spotify.com/track/1WdNG6S6ZJsFatjI3hZYeV)
+* Бодрый бой Baldur's Gate 3: [Old Time Battles, Pt. 1 — Borislav Slavov](https://open.spotify.com/track/15nEdGMv4FycmhCTwKQXJy)
+* Бодрый бой, ещё вариант: [Sixteen Strikes — Borislav Slavov](https://open.spotify.com/track/0TsQvGGDO4qzdnf82HuGI1)
+* Бодрый пиратский бой: [Men of War — Brian Tyler](https://open.spotify.com/track/6Ia8BBNJ8C8uOoXpiAKuLL)
 
 
 # НПС
