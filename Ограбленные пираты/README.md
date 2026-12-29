@@ -26,10 +26,10 @@
 **Переход:** капитан выигрывает большую партию рома у трактирщика и отправляет партию отнести ром на корабль.
 
 **Музыка**
-* Основной трек: [Two Hornpipes (Tortuga) — Hans Zimmer](https://open.spotify.com/track/1I9MOstMVcWANW8Hj3JOQW)
-* Если нужен более длинный фон: [Salty Sailor — David Arkenstone](https://open.spotify.com/track/7mgdH0ViK3hiUD9cqgiwV3)
-* Ближе к настолке: [Barleywine — Will Savino](https://open.spotify.com/track/14SXDaFFXKhigF0qcaHl38)
-* Трактир Baldur's Gate 3: [Ale of Balduran — Borislav Slavov](https://open.spotify.com/track/3bR9lqBpz0S21rvM24R9nH)
+* Плейлист: [DND Lively Tavern Music — Jae Yates](https://open.spotify.com/playlist/4hc98N2WURWgeCLM3oyQh0)
+* Плейлист: [Atmosphere: The Tavern — Brian Davis](https://open.spotify.com/playlist/2StSwZk9mV2DNO3aucMZYx)
+* Плейлист: [Tavern Music for D&D — severin.bartmess](https://open.spotify.com/playlist/5Q8DWZnPe7o7GA96SARmOK)
+* Плейлист: [TTRPG | Bards | Inns & Taverns — Michaël Ghelfi Studios](https://open.spotify.com/playlist/3hmgBCuIMcCFyEUcOaLPeG)
 
 ## Сцена 2: Захваченный корабль
 
@@ -49,9 +49,10 @@
 **Переход:** группа ушла от корабля
 
 **Музыка**
-* Основной трек: [The Black Pearl — Klaus Badelt](https://open.spotify.com/track/60J6XucIsjZBtN7lhJ1Qge)
-* Если нужен портовый фон подлиннее: [Port Royal — Antti Martikainen](https://open.spotify.com/track/5SW5TlL11jITSouUe4HmUg)
-* Ближе к настолке: [Grimdocks — Will Savino](https://open.spotify.com/track/2wqBZ32omgAMsYpYZ3WVlo)
+* Плейлист: [D&D - Docks, & Harbours — Punk Rock Jenny](https://open.spotify.com/playlist/1EDTcCKflvZ4kMbMKQwem3)
+* Плейлист: [DnD Pirates — Will Savino](https://open.spotify.com/playlist/54ZvOysRXaSu1x246yNJwD)
+* Плейлист: [Pirates | DnD and Gaming — Ivan Duch](https://open.spotify.com/playlist/4zEIVaZL9W4datSLd03AOj)
+* Плейлист: [Pirate Ambient - Tabletop Mood Music — Nomomio](https://open.spotify.com/playlist/4l4Rb70ASFloWzKyHJ4wPW)
 
 ## Сцена 3: Встреча со старпомом
 
@@ -70,12 +71,11 @@
 **Переход:** группа отбила кота, он превращается в старпома и рассказывает о том, что случилось в трактире
 
 **Музыка**
-* Пиратский вариант: [Jack Sparrow — Hans Zimmer](https://open.spotify.com/track/2PN6TyqjtzffLkLhB4dgEC)
-* Если погоня переходит в драку: [Swords Crossed — Klaus Badelt](https://open.spotify.com/track/6NbmIRynI3wTN4UWsl39ky)
-* Бодрая погоня, ближе к настолке: [Ain't Gettin' Away With It — Will Savino](https://open.spotify.com/track/7AIGRcXIR8Lac4vThfmlVZ)
-* Ещё одна бодрая погоня: [Cut to the Chase — Henry Jackman](https://open.spotify.com/track/5bRayxnRkkw5zzT8BT3xF8)
-* Комичная энергия погони: [Bard Dance — Borislav Slavov](https://open.spotify.com/track/4RyPvJk0n6DLCptEoe6PE7)
-* Погоня за хитрецом: [Catch the Trickster — Will Savino](https://open.spotify.com/album/5QBRHB4hFdd4bKnHpIxTaY), трек 23 на альбоме Music d20: Vol. 2
+* Плейлист погони: [DnD Intense — Will Savino](https://open.spotify.com/playlist/0OhKwGjFeChOrtPGBdyVtL)
+* Плейлист погони: [DnD Music for Chasing Scenes — Chris Palmer](https://open.spotify.com/playlist/1XmJxJi1JK8tjjFG3SEBUQ)
+* Плейлист погони: [Situation: Chase — Brian Davis](https://open.spotify.com/playlist/1TXWTHKaWNQij6K9Ldn6fU)
+* Плейлист базара и улиц: [DnD City — Will Savino](https://open.spotify.com/playlist/5gnpcmfGRl8GaJlxyVMh4U)
+* Плейлист базара и улиц: [TTRPG | Medieval Fantasy Towns & Markets — Michaël Ghelfi Studios](https://open.spotify.com/playlist/0rBMaSE4DQkG5qLJd9i0w4)
 
 ## Сцена 4: Разговор со старпомом
 
@@ -92,9 +92,9 @@
 **Переход:** группа сформировала план как проникнуть в тюрьму
 
 **Музыка**
-* Основной трек: [The Medallion Calls — Klaus Badelt](https://open.spotify.com/track/35gFlKdC4Pmo88Go1cVrae)
-* Если разговор тише и тревожнее: [Moonlight Serenade — Klaus Badelt](https://open.spotify.com/track/6Mh6lSab3DVaY3wzuZYs6f)
-* Ближе к настолке: [These Walls Tell Tales — Will Savino](https://open.spotify.com/track/6DeTD4rNZiMPzJ8pbFn3xt)
+* Плейлист: [DnD Intrigue — Will Savino](https://open.spotify.com/playlist/4AhKOJBiBc2dwudde67tgk)
+* Плейлист: [DnD - Sneaking & Conspiracy — highway1024](https://open.spotify.com/playlist/0M3a4eeWrTOziMapsrQNOh)
+* Плейлист: [DnD City — Will Savino](https://open.spotify.com/playlist/5gnpcmfGRl8GaJlxyVMh4U)
 
 ## Сцена 5: Проникновение в тюрьму
 
@@ -113,14 +113,12 @@
 * начальник стражи тюрьмы
 
 **Музыка**
-* Пиратский вариант: [Barbossa Is Hungry — Klaus Badelt](https://open.spotify.com/track/5VJeibEwyQApbRi3tnhWs1)
-* Если давит срок казни: [Walk The Plank — Klaus Badelt](https://open.spotify.com/track/0fCE6NtM7kwrznu5ehOy22)
-* Тихое проникновение: [Cunning Cruel Crits — Borislav Slavov](https://open.spotify.com/track/4nkkpWp0uJpvQXmlokSXcJ)
-* Тихое проникновение, ещё вариант: [Shadows And Conspiracies — Marcin Przybyłowicz](https://open.spotify.com/track/7LwrqZr2M0BcCrqR3pYIgX)
-* Тихое проникновение, короткий фон: [In the Shadows — Inon Zur](https://open.spotify.com/track/58iiBtgwX2GMeCSTDisWNZ)
-* Проникновение с боем: [Old Time Battles, Pt. 1 — Borislav Slavov](https://open.spotify.com/track/15nEdGMv4FycmhCTwKQXJy)
-* Проникновение с боем, длиннее: [Sixteen Strikes — Borislav Slavov](https://open.spotify.com/track/0TsQvGGDO4qzdnf82HuGI1)
-* Проникновение с боем, пиратский RPG: [Order of the Assassin — Brian Tyler](https://open.spotify.com/track/7HC2dUiukgeEPbDxSFVfK6)
+* Плейлист тихого проникновения: [DND Ambience: Stealth / Sneaking / Heist — Patron of Bin Chickens](https://open.spotify.com/playlist/0AHrmGLMk9KqIowx0LaQzD)
+* Плейлист тихого проникновения: [Situation: Stealth — Brian Davis](https://open.spotify.com/playlist/6GdFG0fgrJLSXSlEkF6iM0)
+* Плейлист тихого проникновения: [DnD - Sneaking & Conspiracy — highway1024](https://open.spotify.com/playlist/0M3a4eeWrTOziMapsrQNOh)
+* Плейлист проникновения с боем: [DnD Combat — Will Savino](https://open.spotify.com/playlist/5OfeOCp481xOMkF4qBAdlW)
+* Плейлист проникновения с боем: [DnD Combat Music — Michael Sabath](https://open.spotify.com/playlist/5itc0hInJaDGosUvmwVwxC)
+* Плейлист проникновения с боем: [DnD Battle Music — Michal](https://open.spotify.com/playlist/03XOfcnL36k9hTHDth32GJ)
 
 ## Сцена 6: Освобождение корабля
 
@@ -137,13 +135,10 @@
 * начальник стражи тюрьмы
 
 **Музыка**
-* Бой за корабль: [One Last Shot — Klaus Badelt](https://open.spotify.com/track/00f5PRX5IZwqWQUYnHm39U)
-* Когда корабль отходит от пирса: [Drink Up Me Hearties Yo Ho — Hans Zimmer](https://open.spotify.com/track/0HewdQ1l9bckQXPfIO3CYH)
-* Короткий пиратский акцент: [He's a Pirate — Klaus Badelt](https://open.spotify.com/track/4gSFLzxbl5FsniKzQrtqTJ)
-* Бодрый бой, ближе к настолке: [Tussle in the Shipyard — Will Savino](https://open.spotify.com/track/1WdNG6S6ZJsFatjI3hZYeV)
-* Бодрый бой Baldur's Gate 3: [Old Time Battles, Pt. 1 — Borislav Slavov](https://open.spotify.com/track/15nEdGMv4FycmhCTwKQXJy)
-* Бодрый бой, ещё вариант: [Sixteen Strikes — Borislav Slavov](https://open.spotify.com/track/0TsQvGGDO4qzdnf82HuGI1)
-* Бодрый пиратский бой: [Men of War — Brian Tyler](https://open.spotify.com/track/6Ia8BBNJ8C8uOoXpiAKuLL)
+* Плейлист боя: [DnD Combat — Will Savino](https://open.spotify.com/playlist/5OfeOCp481xOMkF4qBAdlW)
+* Плейлист боя: [D&D - Nautical Combat — Punk Rock Jenny](https://open.spotify.com/playlist/23wwFIDNQukMeGOIEIYSY3)
+* Плейлист боя: [DnD Pirates — Will Savino](https://open.spotify.com/playlist/54ZvOysRXaSu1x246yNJwD)
+* Плейлист боя: [DnD Combat Music — Michael Sabath](https://open.spotify.com/playlist/5itc0hInJaDGosUvmwVwxC)
 
 
 # НПС
